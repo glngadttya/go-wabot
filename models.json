@@ -1,0 +1,28 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "kryzen": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Kryzen",
+      "options": {
+        "baseURL": "https://ai.kryzen.site/v1",
+        "apiKey": "PASTE_KEY_LU_DISINI"
+      },
+      "models": {
+        "sb/subq-savant-1.4": {
+          "name": "Savant 1.4"
+        },
+        "subq-savant-1.4-uncensored": {
+          "name": "Savant Uncensored"
+        },
+        "ml/deepseek-v4.1-flash-1017-fast": {
+          "name": "Deepseek Flash"
+        },
+        "deepseek-v4.1-flash-1017-fast-uncensored": {
+          "name": "Deepseek Uncensored"
+        }
+      }
+    }
+  },
+  "model": "kryzen/sb/subq-savant-1.4"
+}
