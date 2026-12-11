@@ -6,7 +6,7 @@
       "name": "Kryzen",
       "options": {
         "baseURL": "https://ai.kryzen.site/v1",
-        "apiKey": "PASTE_KEY_LU_DISINI"
+        "apiKey": "sk-kryzenteam-9858b543c386b2e3-8be4de17ea6ee6548d6c1a30c8d1e5b35c63713b7d47dae9-addd5e15"
       },
       "models": {
         "sb/subq-savant-1.4": {
